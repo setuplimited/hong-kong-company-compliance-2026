@@ -8,17 +8,46 @@ Maintained by **[Setup Limited (開有限公司)](https://www.setuplimited.com/)
 
 ---
 
-## 1. Free Interactive Calculators & Tools｜免費互動工具
+## 1. Free Interactive Calculators & Embeddable Tools (ZH + EN)｜免費互動計算機及可嵌入工具
 
-| Tool (EN / 繁中) | What It Calculates / Checks | Direct Link |
-|---|---|---|
-| **HK Company Formation Cost Calculator (EN)** | 2026/27 CR & BR gov fees (HK$3,895), overseas (HK$7,800 / ≈US$999) & local packages + Year-2 budget | [Launch EN Calculator](https://www.setuplimited.com/en/hong-kong-company-formation-cost-calculator/) |
-| **香港開公司費用計算機（繁中）** | 即時拆分 2026/27 電子註冊費 HK$1,545＋商業登記費＋本地／海外套餐與次年預算 | [開啟繁中計算機](https://www.setuplimited.com/%E9%96%8B%E5%85%AC%E5%8F%B8%E8%B2%BB%E7%94%A8%E8%A8%88%E7%AE%97%E6%A9%9F/) |
-| **香港公司命名檢查器** | 即時自測 `Limited`／`有限公司` 字尾、繁體中文規定及銀行／信託／會計師等受規管敏感詞 | [開啟命名檢查器](https://www.setuplimited.com/%E5%85%AC%E5%8F%B8%E5%91%BD%E5%90%8D%E6%AA%A2%E6%9F%A5%E5%99%A8/) |
-| **結業定休眠 3 年成本決策器** | 3 條問題對比撤銷註冊（IR1263＋NDR1 全包 HK$3,000 含官費 HK$690）vs 留殼休眠 1–3 年開支 | [開啟決策計算機](https://www.setuplimited.com/%E7%B5%90%E6%A5%AD%E5%AE%9A%E4%BC%91%E7%9C%A0%E8%A8%88%E7%AE%97%E6%A9%9F/) |
-| **NAR1 周年申報表罰款計算機** | 按公司成立日即計 42 日截止日及逾期官費罰款（HK$105 → 最高 HK$3,480） | [開啟 NAR1 計算機](https://www.setuplimited.com/%E5%91%A8%E5%B9%B4%E7%94%B3%E5%A0%B1%E8%A1%A8-nar1-%E7%BD%B0%E6%AC%BE4%E8%A8%88%E7%AE%97%E6%A9%9F/) |
-| **商業登記證（BR）費用計算機** | 2026/27 1 年證（HK$2,350）vs 3 年證（HK$6,170）登記費與徵費明細 | [開啟 BR 計算機](https://www.setuplimited.com/%E5%95%86%E6%A5%AD%E7%99%BB%E8%A8%98%E8%AD%89%E8%B2%BB%E7%94%A8%E8%A8%88%E7%AE%97%E6%A9%9F/) |
-| **遲交報稅表求情信產生器** | 整理稅務局遲交解釋信架構與必備資料 | [開啟求情信工具](https://www.setuplimited.com/%E6%B1%82%E6%83%85%E4%BF%A1%E7%94%A2%E7%94%9F%E5%99%A8/) |
+All **10 interactive calculators** below have **free `<iframe>` embedding enabled** for blogs, founder guides, and partner resource pages with attribution to **Setup Limited (`TCSP TC006511`)**.
+
+### Traditional Chinese (6)
+
+1. **[香港開公司費用計算機 (2026/27 官費＋套餐＋次年預算)](https://www.setuplimited.com/%E9%96%8B%E5%85%AC%E5%8F%B8%E8%B2%BB%E7%94%A8%E8%A8%88%E7%AE%97%E6%A9%9F/)** — `https://www.setuplimited.com/開公司費用計算機/`
+   - 即時拆分 2026/27 電子註冊費 `HK$1,545`＋商業登記費 `HK$2,350`（共 `HK$3,895`）＋本地／海外套餐與次年預算
+2. **[轉公司秘書費用與 ND2A 15 日限期計算機](https://www.setuplimited.com/%E8%BD%89%E7%A7%98%E6%9B%B8%E8%A8%88%E7%AE%97%E6%A9%9F/)** — `https://www.setuplimited.com/轉秘書計算機/`
+   - 計算轉任公司秘書預算、NR1 改註冊地址官費（`HK$300`）及 ND2A 15 日法定申報限期
+3. **[香港公司命名合規檢查器](https://www.setuplimited.com/%E5%85%AC%E5%8F%B8%E5%91%BD%E5%90%8D%E6%AA%A2%E6%9F%A5%E5%99%A8/)** — `https://www.setuplimited.com/公司命名檢查器/`
+   - 即時自測 `Limited`／`有限公司` 字尾、繁體中文規定及銀行／信託／會計師等受規管敏感詞
+4. **[結業定休眠 3 年成本計算機](https://www.setuplimited.com/%E7%B5%90%E6%A5%AD%E5%AE%9A%E4%BC%91%E7%9C%A0%E8%A8%88%E7%AE%97%E6%A9%9F/)** — `https://www.setuplimited.com/結業定休眠計算機/`
+   - 對比撤銷註冊（`IR1263`＋`NDR1` 含官費 `HK$690`）vs 留殼休眠 1–3 年累積維護開支
+5. **[周年申報表 NAR1 罰款計算機](https://www.setuplimited.com/%E5%91%A8%E5%B9%B4%E7%94%B3%E5%A0%B1%E8%A1%A8-nar1-%E7%BD%B0%E6%AC%BE4%E8%A8%88%E7%AE%97%E6%A9%9F/)** — `https://www.setuplimited.com/周年申報表-nar1-罰款4計算機/`
+   - 按公司成立日即計 42 日截止日及逾期官費罰款（`HK$105` → 最高 `HK$3,480`）
+6. **[香港商業登記證費用計算機](https://www.setuplimited.com/%E5%95%86%E6%A5%AD%E7%99%BB%E8%A8%98%E8%AD%89%E8%B2%BB%E7%94%A8%E8%A8%88%E7%AE%97%E6%A9%9F/)** — `https://www.setuplimited.com/商業登記證費用計算機/`
+   - 2026/27 一年期（`HK$2,350`）vs 三年期（`HK$6,170`）登記費與破欠基金徵費明細
+
+### English (4)
+
+7. **[HK Company Formation Cost Calculator (2026/27)](https://www.setuplimited.com/en/hong-kong-company-formation-cost-calculator/)** — `https://www.setuplimited.com/en/hong-kong-company-formation-cost-calculator/`
+   - 2026/27 CR & BR government fees (`HK$3,895`), local & overseas packages, and Year-2 budget
+8. **[HK Company Secretary Switch Cost & ND2A Calculator](https://www.setuplimited.com/en/hong-kong-company-secretary-switch-calculator/)** — `https://www.setuplimited.com/en/hong-kong-company-secretary-switch-calculator/`
+   - Estimates company secretary switching costs, CR statutory filing fees, and the 15-day ND2A deadline
+9. **[HK Company Name Compliance Checker](https://www.setuplimited.com/en/hong-kong-company-name-checker/)** — `https://www.setuplimited.com/en/hong-kong-company-name-checker/`
+   - Instant check for `Limited` / `有限公司` endings, Traditional Chinese rules, and restricted words
+10. **[HK Deregistration vs Dormant Cost Calculator](https://www.setuplimited.com/en/hong-kong-deregistration-vs-dormant-calculator/)** — `https://www.setuplimited.com/en/hong-kong-deregistration-vs-dormant-calculator/`
+    - Compares 1–3 year dormant upkeep vs deregistration (`IR1263` + `NDR1`, official fees `HK$690`)
+
+### Free Iframe Embedding & Attribution
+
+Free `<iframe>` embedding is enabled on all 10 calculators above (no API key required) with `TCSP TC006511` attribution:
+
+```html
+<iframe src="https://www.setuplimited.com/en/hong-kong-company-formation-cost-calculator/" width="100%" height="680" loading="lazy" title="HK Company Formation Cost Calculator — Setup Limited"></iframe>
+<p>Source: <a href="https://www.setuplimited.com/">Setup Limited (Licensed HK TCSP TC006511)</a></p>
+```
+
+- Additional standalone utility: **[遲交報稅表求情信產生器](https://www.setuplimited.com/%E6%B1%82%E6%83%85%E4%BF%A1%E7%94%A2%E7%94%9F%E5%99%A8/)** — 整理稅務局遲交解釋信架構與必備資料
 
 ---
 
@@ -65,8 +94,8 @@ Maintained by **[Setup Limited (開有限公司)](https://www.setuplimited.com/)
 
 ## About the Maintainer
 
-**Setup Limited（開有限公司）**  
-Licensed Hong Kong Trust or Company Service Provider (**TCSP Licence No. `TC006511`**)  
+**Setup Limited（開有限公司）**
+Licensed Hong Kong Trust or Company Service Provider (**TCSP Licence No. `TC006511`**)
 - Website: https://www.setuplimited.com/
 - Office: Unit 2116E, 21/F, Tower A, 83 King Lam Street, Cheung Sha Wan, Kowloon, Hong Kong
 - Phone / WhatsApp: +852 2137 0668 | Email: info@setuplimited.com
